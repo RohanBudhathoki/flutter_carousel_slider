@@ -1,10 +1,14 @@
-name: carousel_slider
+name: carousel_slider                    # DO NOT change this
 description: A carousel slider widget, support infinite scroll and custom child widget.
-homepage: https://github.com/serenader2014/flutter_carousel_slider
-repository: https://github.com/serenader2014/flutter_carousel_slider
-version: 5.1.1
+homepage: https://github.com/RohanBudhathoki/flutter_carousel_slider
+repository: https://github.com/RohanBudhathoki/flutter_carousel_slider
+
+# Bump version so it still matches ^5.0.0 but is clearly your build
+version: 5.1.1+nr.1
 
 environment:
+  # Match modern Dart; upstream 5.x targets Dart 3, but this still works.
+  # If you’re fully on Dart 3, you can tighten to '>=3.0.0 <4.0.0'.
   sdk: '>=2.12.0 <4.0.0'
 
 dependencies:
@@ -15,3 +19,6 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
+
+# If you won’t publish to pub.dev, uncomment the next line:
+# publish_to: "none"
